@@ -1,0 +1,12 @@
+# Rime user dictionary
+#@/db_name	sbpy
+#@/db_type	userdb
+#@/rime_version	1.14.0
+#@/tick	6
+#@/user_id	82e956ca-2a56-4770-ae65-8bd51193fcde
+chen52152 	陈	c=1 d=1 t=6
+de32511 	的	c=1 d=0.995012 t=6
+shang21111 de32511 	上的	c=1 d=1 t=6
+shang24325 	尚	c=1 d=1 t=6
+sheng13553 da13444 de32511 	盛大的	c=1 d=1 t=6
+zang12213 	藏	c=1 d=1 t=6

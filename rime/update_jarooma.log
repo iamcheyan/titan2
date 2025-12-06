@@ -1,0 +1,166 @@
+[2025-10-26 15:17:44] 开始更新 jaroomaji 词库...
+[2025-10-26 15:17:44] 创建临时目录: /tmp/rime-jaroomaji-update
+[2025-10-26 15:17:44] 备份文件: jaroomaji.jmdict.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151744/
+[2025-10-26 15:17:44] 备份文件: jaroomaji.kana_kigou.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151744/
+[2025-10-26 15:17:44] 备份文件: jaroomaji.mozc.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151744/
+[2025-10-26 15:17:44] 备份文件: jaroomaji.mozcemoji.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151744/
+[2025-10-26 15:17:44] 备份文件: jaroomaji.kanjidic2.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151744/
+[2025-10-26 15:17:44] 备份文件: jaroomaji.schema.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151744/
+[2025-10-26 15:17:44] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:17:55] 克隆仓库到: /tmp/rime-jaroomaji-update
+[2025-10-26 15:17:55] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:17:55] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:17:55] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:17:55] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:17:55] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:17:55] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:17:55] 重新部署 Rime 配置...
+[2025-10-26 15:17:55] 删除 build 目录
+[2025-10-26 15:17:55] 注意: 未找到重新部署命令，请手动重启输入法
+[2025-10-26 15:17:55] 清理临时目录
+[2025-10-26 15:17:55] 词库更新完成！
+[2025-10-26 15:17:55] ==========================================
+[2025-10-26 15:19:08] 开始更新 jaroomaji 词库...
+[2025-10-26 15:19:08] 创建临时目录: /tmp/rime-jaroomaji-update
+[2025-10-26 15:19:08] 备份文件: jaroomaji.jmdict.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151908/
+[2025-10-26 15:19:08] 备份文件: jaroomaji.kana_kigou.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151908/
+[2025-10-26 15:19:08] 备份文件: jaroomaji.mozc.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151908/
+[2025-10-26 15:19:08] 备份文件: jaroomaji.mozcemoji.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151908/
+[2025-10-26 15:19:08] 备份文件: jaroomaji.kanjidic2.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151908/
+[2025-10-26 15:19:08] 备份文件: jaroomaji.schema.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_151908/
+[2025-10-26 15:19:08] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:19:19] 克隆仓库到: /tmp/rime-jaroomaji-update
+[2025-10-26 15:19:19] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:19:19] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:19:19] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:19:19] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:19:19] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:19:19] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:19:19] 准备重新部署 Rime 配置...
+[2025-10-26 15:19:19] 注意: 请手动重启输入法以应用更新
+[2025-10-26 15:19:19] 清理临时目录
+[2025-10-26 15:19:19] 词库更新完成！
+[2025-10-26 15:19:19] ==========================================
+[2025-10-26 15:23:05] 开始更新 jaroomaji 词库...
+[2025-10-26 15:23:05] 创建临时目录: /tmp/rime-jaroomaji-update
+[2025-10-26 15:23:05] 备份文件: jaroomaji.jmdict.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_152305/
+[2025-10-26 15:23:05] 备份文件: jaroomaji.kana_kigou.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_152305/
+[2025-10-26 15:23:05] 备份文件: jaroomaji.mozc.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_152305/
+[2025-10-26 15:23:05] 备份文件: jaroomaji.mozcemoji.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_152305/
+[2025-10-26 15:23:05] 备份文件: jaroomaji.kanjidic2.dict.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_152305/
+[2025-10-26 15:23:05] 备份文件: jaroomaji.schema.yaml -> /Users/tetsuya/.dotfiles/config/org.fcitx.Fcitx5/data/fcitx5/rime/backup/20251026_152305/
+[2025-10-26 15:23:05] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:23:16] 克隆仓库到: /tmp/rime-jaroomaji-update
+[2025-10-26 15:23:16] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:23:16] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:23:16] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:23:16] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:23:16] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:23:16] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:23:16] 清理临时目录
+[2025-10-26 15:23:16] 词库更新完成！
+[2025-10-26 15:23:16] ==========================================
+[2025-10-26 15:24:25] 开始更新 jaroomaji 词库...
+[2025-10-26 15:24:25] 创建临时目录: /tmp/rime-jaroomaji-update
+[2025-10-26 15:24:25] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:24:36] 克隆仓库到: /tmp/rime-jaroomaji-update
+[2025-10-26 15:24:36] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:24:36] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:24:36] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:24:36] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:24:36] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:24:36] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:24:36] 清理临时目录
+[2025-10-26 15:24:36] 词库更新完成！
+[2025-10-26 15:24:36] ==========================================
+[2025-10-26 15:35:25] 开始更新 jaroomaji 词库...
+[2025-10-26 15:35:25] 创建临时目录: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:35:25] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:35:37] 克隆仓库到: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:35:37] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:35:37] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:35:37] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:35:37] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:35:37] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:35:37] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:35:37] 清理临时目录
+[2025-10-26 15:35:37] 词库更新完成！
+[2025-10-26 15:35:37] ==========================================
+[2025-10-26 15:42:05] 开始更新 jaroomaji 词库...
+[2025-10-26 15:42:05] 创建临时目录: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:42:05] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:42:18] 克隆仓库到: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:42:18] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:42:18] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:42:18] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:42:18] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:42:18] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:42:18] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:42:18] 清理临时目录
+[2025-10-26 15:42:18] 词库更新完成！
+[2025-10-26 15:42:18] ==========================================
+[2025-10-26 15:43:18] 开始更新 jaroomaji 词库...
+[2025-10-26 15:43:18] 创建临时目录: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:43:18] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:43:29] 克隆仓库到: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:43:29] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:43:29] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:43:29] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:43:29] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:43:29] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:43:29] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:43:29] 清理临时目录
+[2025-10-26 15:43:29] 词库更新完成！
+[2025-10-26 15:43:29] ==========================================
+[2025-10-26 15:47:04] 开始更新 jaroomaji 词库...
+[2025-10-26 15:47:04] 创建临时目录: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:47:04] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:47:16] 克隆仓库到: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:47:16] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:47:16] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:47:16] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:47:16] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:47:16] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:47:16] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:47:16] 清理临时目录
+[2025-10-26 15:47:16] 词库更新完成！
+[2025-10-26 15:47:16] ==========================================
+[2025-10-26 15:47:31] 开始更新 jaroomaji 词库...
+[2025-10-26 15:47:31] 创建临时目录: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:47:31] 开始从 GitHub 下载最新文件...
+[2025-10-26 15:47:44] 克隆仓库到: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:47:44] 更新文件: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:47:44] 更新文件: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:47:44] 更新文件: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:47:44] 更新文件: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:47:44] 更新文件: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:47:44] 更新文件: jaroomaji.schema.yaml
+[2025-10-26 15:47:44] 清理临时目录
+[2025-10-26 15:47:44] 词库更新完成！
+[2025-10-26 15:47:44] ==========================================
+[2025-10-26 15:48:45] jaroomaji 辞書の更新を開始...
+[2025-10-26 15:48:45] 一時ディレクトリを作成: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:48:45] GitHub から最新ファイルのダウンロードを開始...
+[2025-10-26 15:48:56] リポジトリをクローン: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:48:56] ファイルを更新: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:48:56] ファイルを更新: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:48:56] ファイルを更新: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:48:56] ファイルを更新: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:48:56] ファイルを更新: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:48:56] ファイルを更新: jaroomaji.schema.yaml
+[2025-10-26 15:48:56] 一時ディレクトリをクリーンアップ
+[2025-10-26 15:48:56] 辞書更新完了！
+[2025-10-26 15:48:56] ==========================================
+[2025-10-26 15:48:59] jaroomaji 辞書の更新を開始...
+[2025-10-26 15:48:59] 一時ディレクトリを作成: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:48:59] GitHub から最新ファイルのダウンロードを開始...
+[2025-10-26 15:49:11] リポジトリをクローン: /Users/tetsuya/.cache/rime-jaroomaji-update
+[2025-10-26 15:49:11] ファイルを更新: jaroomaji.jmdict.dict.yaml
+[2025-10-26 15:49:11] ファイルを更新: jaroomaji.kana_kigou.dict.yaml
+[2025-10-26 15:49:11] ファイルを更新: jaroomaji.mozc.dict.yaml
+[2025-10-26 15:49:11] ファイルを更新: jaroomaji.mozcemoji.dict.yaml
+[2025-10-26 15:49:11] ファイルを更新: jaroomaji.kanjidic2.dict.yaml
+[2025-10-26 15:49:11] ファイルを更新: jaroomaji.schema.yaml
+[2025-10-26 15:49:11] 一時ディレクトリをクリーンアップ
+[2025-10-26 15:49:11] 辞書更新完了！
+[2025-10-26 15:49:11] ==========================================
